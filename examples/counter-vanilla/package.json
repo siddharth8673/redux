@@ -4,8 +4,8 @@
   "description": "A simple counter implemented using Redux",
   "main": "index.html",
   "scripts": {
-    "start": "parcel index.html --open",
-    "build": "parcel build index.html"
+    "start": "node init && parcel index.html --open",
+    "build": "node init && parcel build index.html"
   },
   "devDependencies": {
     "@babel/core": "^7.2.0",
